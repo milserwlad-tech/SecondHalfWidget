@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.secondhalf.widget.app-debug-34:/layout_widget_secondhalf.xml.flat",
+        "source": "com.secondhalf.widget.app-main-36:/layout/widget_secondhalf.xml"
+    },
+    {
+        "merged": "com.secondhalf.widget.app-debug-34:/drawable-nodpi_secondhalf_planet.png.flat",
+        "source": "com.secondhalf.widget.app-main-36:/drawable-nodpi/secondhalf_planet.png"
+    },
+    {
+        "merged": "com.secondhalf.widget.app-debug-34:/xml_secondhalf_widget_info.xml.flat",
+        "source": "com.secondhalf.widget.app-main-36:/xml/secondhalf_widget_info.xml"
+    },
+    {
+        "merged": "com.secondhalf.widget.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.secondhalf.widget.app-main-36:/layout/activity_main.xml"
+    }
+]

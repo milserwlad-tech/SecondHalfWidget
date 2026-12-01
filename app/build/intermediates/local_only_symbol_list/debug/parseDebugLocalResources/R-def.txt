@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+drawable secondhalf_planet
+id enable_location
+id refresh_weather
+id status
+id widget_calendar
+id widget_clock
+id widget_condition
+id widget_forecast
+id widget_high_low
+id widget_month
+id widget_planet
+id widget_root
+id widget_temp
+id widget_weather_location
+layout activity_main
+layout widget_secondhalf
+string app_name
+string widget_description
+style AppTheme
+xml secondhalf_widget_info

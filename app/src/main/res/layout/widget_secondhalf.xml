@@ -1,0 +1,140 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#99000000">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.08"
+        android:orientation="vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="4dp">
+
+        <TextClock
+            android:id="@+id/widget_clock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:format12Hour="h:mm"
+            android:format24Hour="HH:mm"
+            android:gravity="center_vertical"
+            android:textColor="#FFFFFFFF"
+            android:textSize="54sp"
+            android:fontFamily="sans-serif-condensed"
+            android:includeFontPadding="false"/>
+
+        <TextView
+            android:id="@+id/widget_weather_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Определение погоды…"
+            android:textColor="#FFFFFFFF"
+            android:textSize="12sp"
+            android:singleLine="true"
+            android:ellipsize="marquee"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/widget_temp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—°"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="30sp"
+                    android:fontFamily="sans-serif-condensed"
+                    android:includeFontPadding="false"/>
+
+                <TextView
+                    android:id="@+id/widget_condition"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Погода"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="13sp"
+                    android:maxLines="1"/>
+
+                <TextView
+                    android:id="@+id/widget_high_low"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="▼ —°  ▲ —°"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:id="@+id/widget_forecast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Завтра  —°/—°"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="12sp"
+                    android:maxLines="2"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/widget_planet"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:src="@drawable/secondhalf_planet"
+                android:scaleType="fitCenter"
+                android:contentDescription="Декоративная планета"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="8dp"
+        android:background="#55FFFFFF"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.92"
+        android:orientation="vertical"
+        android:paddingTop="5dp"
+        android:paddingEnd="5dp">
+
+        <TextView
+            android:id="@+id/widget_month"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="Декабрь 2026"
+            android:textColor="#FFFFFFFF"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif-condensed"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:id="@+id/widget_calendar"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:text="Пн Вт Ср Чт Пт Сб Вс
+"
+            android:textColor="#FFFFFFFF"
+            android:textSize="11sp"
+            android:lineSpacingMultiplier="1.22"
+            android:includeFontPadding="false"/>
+    </LinearLayout>
+</LinearLayout>
